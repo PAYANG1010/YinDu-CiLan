@@ -10,7 +10,8 @@
 | --- | --- | --- | --- | --- |
 | [正式版](https://github.com/PAYANG1010/YinDu-CiLan/releases/latest) | 2.9 | 2.9 | Windows 1.2 / Android 1.2.1 | 推荐日常使用 |
 | [已公开测试版](https://github.com/PAYANG1010/YinDu-CiLan/releases/tag/preview-yindu-4.31-cilan-2.9.0) | 4.31 | 4.23.10 | 2.9.0 | 支持离线对轴等新功能 |
-| 最新完成的测试构建 | 4.32 | 4.23.11 | 2.9.2 | 安装包待同步至 Releases；真机验证尚未完成 |
+| [音渡最新公开测试版](https://github.com/PAYANG1010/YinDu-CiLan/releases/tag/preview-yindu-4.32) | 4.32 | 4.23.11 | — | 两款音渡安装包已公开；真机验证尚未完成 |
+| 词澜最新完成的测试构建 | — | — | 2.9.2 | 词澜及整合安装包待审核发布 |
 
 [浏览全部版本与历史测试版](https://github.com/PAYANG1010/YinDu-CiLan/releases) · [提交问题](https://github.com/PAYANG1010/YinDu-CiLan/issues)
 

@@ -4,6 +4,8 @@
 
 ![小渡与小澜 · 音渡 × 词澜宣传封面](docs/cover-mascots.png)
 
+**QQ 群：1138834984**（用户交流、使用答疑与 Bug 反馈）
+
 ## 版本与下载
 
 **最新正式版 v4.47.1（Android 修订 · 2026-12-23）** · [发布说明与全部安装包](https://github.com/PAYANG1010/YinDu-CiLan/releases/latest)
